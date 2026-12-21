@@ -1,0 +1,933 @@
+{
+ "suburban_garden": {
+  "kind": "hdri",
+  "name": "Suburban Garden",
+  "authors": [
+   "Dimitrios Savva",
+   "Jarod Guest"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/suburban_garden",
+  "files": [
+   "hdri/suburban_garden_2k.hdr",
+   "hdri/suburban_garden_4k.hdr"
+  ]
+ },
+ "herringbone_parquet": {
+  "kind": "texture",
+  "name": "Herringbone Parquet",
+  "authors": [
+   "Jenelle van Heerden",
+   "Sergej Majboroda"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/herringbone_parquet",
+  "dimensions": [
+   3400.0000953674316,
+   3400.0000953674316
+  ],
+  "files": [
+   "textures/herringbone_parquet_diff.jpg",
+   "textures/herringbone_parquet_nor.jpg",
+   "textures/herringbone_parquet_arm.jpg"
+  ]
+ },
+ "white_plaster_02": {
+  "kind": "texture",
+  "name": "White Plaster 02",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/white_plaster_02",
+  "dimensions": [
+   1000,
+   1000
+  ],
+  "files": [
+   "textures/white_plaster_02_diff.jpg",
+   "textures/white_plaster_02_nor.jpg",
+   "textures/white_plaster_02_arm.jpg"
+  ]
+ },
+ "sandstone_blocks_08": {
+  "kind": "texture",
+  "name": "Sandstone Blocks 08",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/sandstone_blocks_08",
+  "dimensions": [
+   3000,
+   3000
+  ],
+  "files": [
+   "textures/sandstone_blocks_08_diff.jpg",
+   "textures/sandstone_blocks_08_nor.jpg",
+   "textures/sandstone_blocks_08_arm.jpg"
+  ]
+ },
+ "roof_slates_03": {
+  "kind": "texture",
+  "name": "Roof Slates 03",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/roof_slates_03",
+  "dimensions": [
+   3000,
+   3000
+  ],
+  "files": [
+   "textures/roof_slates_03_diff.jpg",
+   "textures/roof_slates_03_nor.jpg",
+   "textures/roof_slates_03_arm.jpg"
+  ]
+ },
+ "leafy_grass": {
+  "kind": "texture",
+  "name": "Leafy Grass",
+  "authors": [
+   "Charlotte Baglioni"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/leafy_grass",
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "files": [
+   "textures/leafy_grass_diff.jpg",
+   "textures/leafy_grass_nor.jpg",
+   "textures/leafy_grass_arm.jpg"
+  ]
+ },
+ "concrete_pavers": {
+  "kind": "texture",
+  "name": "Concrete Pavers",
+  "authors": [
+   "Amal Kumar"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/concrete_pavers",
+  "dimensions": [
+   1920.0000762939453,
+   1920.0000762939453
+  ],
+  "files": [
+   "textures/concrete_pavers_diff.jpg",
+   "textures/concrete_pavers_nor.jpg",
+   "textures/concrete_pavers_arm.jpg"
+  ]
+ },
+ "rough_linen": {
+  "kind": "texture",
+  "name": "Rough Linen",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/rough_linen",
+  "dimensions": [
+   270.7081392676629,
+   271.29998803138733
+  ],
+  "files": [
+   "textures/rough_linen_diff.jpg",
+   "textures/rough_linen_nor.jpg",
+   "textures/rough_linen_arm.jpg"
+  ]
+ },
+ "poly_wool_herringbone": {
+  "kind": "texture",
+  "name": "Poly Wool Herringbone",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/poly_wool_herringbone",
+  "dimensions": [
+   270.0788548673393,
+   275.70000290870667
+  ],
+  "files": [
+   "textures/poly_wool_herringbone_diff.jpg",
+   "textures/poly_wool_herringbone_nor.jpg",
+   "textures/poly_wool_herringbone_arm.jpg"
+  ]
+ },
+ "marble_01": {
+  "kind": "texture",
+  "name": "Marble 01",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/marble_01",
+  "dimensions": [
+   1500,
+   1500
+  ],
+  "files": [
+   "textures/marble_01_diff.jpg",
+   "textures/marble_01_nor.jpg",
+   "textures/marble_01_arm.jpg"
+  ]
+ },
+ "black_walnut_veneer_02": {
+  "kind": "texture",
+  "name": "Black Walnut Veneer 02",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/black_walnut_veneer_02",
+  "dimensions": [
+   1000,
+   1000
+  ],
+  "files": [
+   "textures/black_walnut_veneer_02_diff.jpg",
+   "textures/black_walnut_veneer_02_nor.jpg",
+   "textures/black_walnut_veneer_02_arm.jpg"
+  ]
+ },
+ "fine_grained_wood": {
+  "kind": "texture",
+  "name": "Fine Grained Wood",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/fine_grained_wood",
+  "dimensions": [
+   600.0000238418579,
+   600.0000238418579
+  ],
+  "files": [
+   "textures/fine_grained_wood_diff.jpg",
+   "textures/fine_grained_wood_nor.jpg",
+   "textures/fine_grained_wood_arm.jpg"
+  ]
+ },
+ "marble_tiles": {
+  "kind": "texture",
+  "name": "Marble Tiles",
+  "authors": [
+   "Charlotte Baglioni"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/marble_tiles",
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "files": [
+   "textures/marble_tiles_diff.jpg",
+   "textures/marble_tiles_nor.jpg",
+   "textures/marble_tiles_arm.jpg"
+  ]
+ },
+ "brushed_concrete_03": {
+  "kind": "texture",
+  "name": "Brushed Concrete 03",
+  "authors": [
+   "Amal Kumar"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/brushed_concrete_03",
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "files": [
+   "textures/brushed_concrete_03_diff.jpg",
+   "textures/brushed_concrete_03_nor.jpg",
+   "textures/brushed_concrete_03_arm.jpg"
+  ]
+ },
+ "brown_leather": {
+  "kind": "texture",
+  "name": "Brown Leather",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/brown_leather",
+  "dimensions": [
+   400.0000059604645,
+   400.00003576278687
+  ],
+  "files": [
+   "textures/brown_leather_diff.jpg",
+   "textures/brown_leather_nor.jpg",
+   "textures/brown_leather_arm.jpg"
+  ]
+ },
+ "other": [
+  {
+   "id": "oidn-weights",
+   "type": "denoiser weights",
+   "files": [
+    "oidn/rt_hdr_alb_nrm.tza",
+    "oidn/rt_hdr_alb_nrm_small.tza"
+   ],
+   "author": "Intel Corporation",
+   "license": "Apache-2.0",
+   "source": "https://github.com/RenderKit/oidn-weights"
+  }
+ ],
+ "green_point_park": {
+  "kind": "hdri",
+  "name": "Green Point Park",
+  "authors": [
+   "Greg Zaal",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/green_point_park",
+  "files": [
+   "hdri/green_point_park_2k.hdr",
+   "hdri/green_point_park_4k.hdr"
+  ]
+ },
+ "meadow_2": {
+  "kind": "hdri",
+  "name": "Meadow 2",
+  "authors": [
+   "Sergej Majboroda"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/meadow_2",
+  "files": [
+   "hdri/meadow_2_2k.hdr",
+   "hdri/meadow_2_4k.hdr"
+  ]
+ },
+ "wool_boucle": {
+  "kind": "texture",
+  "name": "Wool Boucle",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/wool_boucle",
+  "dimensions": [
+   314.78237097288206,
+   390.10000228881836
+  ],
+  "files": [
+   "textures/wool_boucle_diff.jpg",
+   "textures/wool_boucle_nor.jpg",
+   "textures/wool_boucle_arm.jpg"
+  ]
+ },
+ "fabric_pattern_07": {
+  "kind": "texture",
+  "name": "Fabric Pattern 07",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/fabric_pattern_07",
+  "dimensions": [
+   400.0000059604645,
+   400.00003576278687
+  ],
+  "files": [
+   "textures/fabric_pattern_07_nor.jpg",
+   "textures/fabric_pattern_07_arm.jpg"
+  ]
+ },
+ "modern_arm_chair_01": {
+  "kind": "model",
+  "name": "Modern Arm Chair 01",
+  "authors": [
+   "Vibrant Nordic"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/modern_arm_chair_01",
+  "dimensions": [
+   820.3444182872772,
+   986.5616858005524,
+   1022.8520567470696
+  ],
+  "files": [
+   "models/modern_arm_chair_01/modern_arm_chair_01.gltf",
+   "models/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+   "models/modern_arm_chair_01/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+   "models/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_arm_1k.jpg",
+   "models/modern_arm_chair_01/textures/modern_arm_chair_01_legs_diff_1k.jpg",
+   "models/modern_arm_chair_01/textures/modern_arm_chair_01_legs_arm_1k.jpg",
+   "models/modern_arm_chair_01/modern_arm_chair_01.bin",
+   "models/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_diff_1k.jpg"
+  ]
+ },
+ "modern_coffee_table_01": {
+  "kind": "model",
+  "name": "Modern Coffee Table 01",
+  "authors": [
+   "Amin"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/modern_coffee_table_01",
+  "dimensions": [
+   1201.8300294876099,
+   600.0000834465027,
+   389.99998569488525
+  ],
+  "files": [
+   "models/modern_coffee_table_01/modern_coffee_table_01.gltf",
+   "models/modern_coffee_table_01/modern_coffee_table_01.bin",
+   "models/modern_coffee_table_01/textures/modern_coffee_table_01_rough_1k.jpg",
+   "models/modern_coffee_table_01/textures/modern_coffee_table_01_diff_1k.jpg",
+   "models/modern_coffee_table_01/textures/modern_coffee_table_01_nor_gl_1k.jpg"
+  ]
+ },
+ "coffee_table_round_01": {
+  "kind": "model",
+  "name": "Coffee Table Round 01",
+  "authors": [
+   "Ulan Cabanilla"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/coffee_table_round_01",
+  "dimensions": [
+   1301.3009428977966,
+   1301.3015985488892,
+   491.0094439983368
+  ],
+  "files": [
+   "models/coffee_table_round_01/coffee_table_round_01.gltf",
+   "models/coffee_table_round_01/textures/coffee_table_round_01_diff_1k.jpg",
+   "models/coffee_table_round_01/textures/coffee_table_round_01_arm_1k.jpg",
+   "models/coffee_table_round_01/coffee_table_round_01.bin",
+   "models/coffee_table_round_01/textures/coffee_table_round_01_nor_gl_1k.jpg"
+  ]
+ },
+ "side_table_01": {
+  "kind": "model",
+  "name": "Side Table 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/side_table_01",
+  "dimensions": [
+   550.0000715255737,
+   450.00001788139343,
+   550.6622816901654
+  ],
+  "files": [
+   "models/side_table_01/side_table_01.gltf",
+   "models/side_table_01/side_table_01.bin",
+   "models/side_table_01/textures/side_table_01_diff_1k.jpg",
+   "models/side_table_01/textures/side_table_01_nor_gl_1k.jpg",
+   "models/side_table_01/textures/side_table_01_arm_1k.jpg"
+  ]
+ },
+ "modern_wooden_cabinet": {
+  "kind": "model",
+  "name": "Modern Wooden Cabinet",
+  "authors": [
+   "Patrik Pangerl"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/modern_wooden_cabinet",
+  "dimensions": [
+   2440.0004148483276,
+   520.0000107288361,
+   680.1425069570541
+  ],
+  "files": [
+   "models/modern_wooden_cabinet/modern_wooden_cabinet.gltf",
+   "models/modern_wooden_cabinet/modern_wooden_cabinet.bin",
+   "models/modern_wooden_cabinet/textures/modern_wooden_cabinet_nor_gl_1k.jpg",
+   "models/modern_wooden_cabinet/textures/modern_wooden_cabinet_arm_1k.jpg",
+   "models/modern_wooden_cabinet/textures/modern_wooden_cabinet_diff_1k.jpg"
+  ]
+ },
+ "potted_plant_01": {
+  "kind": "model",
+  "name": "Potted Plant 01",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/potted_plant_01",
+  "dimensions": [
+   588.9185070991516,
+   636.6117596626282,
+   1350.7787585258484
+  ],
+  "files": [
+   "models/potted_plant_01/potted_plant_01.gltf",
+   "models/potted_plant_01/textures/potted_plant_01_pot_rough_1k.jpg",
+   "models/potted_plant_01/textures/potted_plant_01_leaves_nor_gl_1k.jpg",
+   "models/potted_plant_01/textures/potted_plant_01_pot_diff_1k.jpg",
+   "models/potted_plant_01/potted_plant_01.bin",
+   "models/potted_plant_01/textures/potted_plant_01_leaves_rough_1k.jpg",
+   "models/potted_plant_01/textures/potted_plant_01_pot_nor_gl_1k.jpg",
+   "models/potted_plant_01/textures/potted_plant_01_leaves_diff_1k.jpg"
+  ]
+ },
+ "potted_plant_02": {
+  "kind": "model",
+  "name": "Potted Plant 02",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/potted_plant_02",
+  "dimensions": [
+   701.1570334434509,
+   657.3865860700607,
+   841.1787391305552
+  ],
+  "files": [
+   "models/potted_plant_02/potted_plant_02.gltf",
+   "models/potted_plant_02/textures/potted_plant_02_leaves_diff_1k.jpg",
+   "models/potted_plant_02/potted_plant_02.bin",
+   "models/potted_plant_02/textures/potted_plant_02_pot_rough_1k.jpg",
+   "models/potted_plant_02/textures/potted_plant_02_leaves_rough_1k.jpg",
+   "models/potted_plant_02/textures/potted_plant_02_pot_diff_1k.jpg",
+   "models/potted_plant_02/textures/potted_plant_02_leaves_nor_gl_1k.jpg",
+   "models/potted_plant_02/textures/potted_plant_02_pot_nor_gl_1k.jpg"
+  ]
+ },
+ "potted_plant_04": {
+  "kind": "model",
+  "name": "Potted Plant 04",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/potted_plant_04",
+  "dimensions": [
+   170.27407884597778,
+   185.9453096985817,
+   267.5964875961654
+  ],
+  "files": [
+   "models/potted_plant_04/potted_plant_04.gltf",
+   "models/potted_plant_04/potted_plant_04.bin",
+   "models/potted_plant_04/textures/potted_plant_04_nor_gl_1k.jpg",
+   "models/potted_plant_04/textures/potted_plant_04_arm_1k.jpg",
+   "models/potted_plant_04/textures/potted_plant_04_diff_1k.jpg"
+  ]
+ },
+ "book_encyclopedia_set_01": {
+  "kind": "model",
+  "name": "Book Encyclopedia Set 01",
+  "authors": [
+   "John Malcolm"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+  "dimensions": [
+   551.2974057346582,
+   163.06233406066895,
+   237.41818653931634
+  ],
+  "files": [
+   "models/book_encyclopedia_set_01/book_encyclopedia_set_01.gltf",
+   "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_diff_1k.jpg",
+   "models/book_encyclopedia_set_01/book_encyclopedia_set_01.bin",
+   "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg",
+   "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_arm_1k.jpg",
+   "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg",
+   "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_diff_1k.jpg",
+   "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg"
+  ]
+ },
+ "ceramic_vase_01": {
+  "kind": "model",
+  "name": "Ceramic Vase 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/ceramic_vase_01",
+  "dimensions": [
+   204.87193763256073,
+   206.37669414281845,
+   401.379804010503
+  ],
+  "files": [
+   "models/ceramic_vase_01/ceramic_vase_01.gltf",
+   "models/ceramic_vase_01/textures/ceramic_vase_01_nor_gl_1k.jpg",
+   "models/ceramic_vase_01/textures/ceramic_vase_01_diff_1k.jpg",
+   "models/ceramic_vase_01/textures/ceramic_vase_01_arm_1k.jpg",
+   "models/ceramic_vase_01/ceramic_vase_01.bin"
+  ]
+ },
+ "ceramic_vase_03": {
+  "kind": "model",
+  "name": "Ceramic Vase 03",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/ceramic_vase_03",
+  "dimensions": [
+   112.45502531528473,
+   112.45502158999443,
+   414.438920259272
+  ],
+  "files": [
+   "models/ceramic_vase_03/ceramic_vase_03.gltf",
+   "models/ceramic_vase_03/textures/ceramic_vase_03_rough_1k.jpg",
+   "models/ceramic_vase_03/textures/ceramic_vase_03_nor_gl_1k.jpg",
+   "models/ceramic_vase_03/ceramic_vase_03.bin",
+   "models/ceramic_vase_03/textures/ceramic_vase_03_diff_1k.jpg"
+  ]
+ },
+ "hanging_picture_frame_01": {
+  "kind": "model",
+  "name": "Hanging Picture Frame 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/hanging_picture_frame_01",
+  "dimensions": [
+   593.999981880188,
+   15.749315607536118,
+   840.999960899353
+  ],
+  "files": [
+   "models/hanging_picture_frame_01/hanging_picture_frame_01.gltf",
+   "models/hanging_picture_frame_01/textures/hanging_picture_frame_01_artwork_roughness_1k.jpg",
+   "models/hanging_picture_frame_01/hanging_picture_frame_01.bin",
+   "models/hanging_picture_frame_01/textures/hanging_picture_frame_01_artwork_diff_1k.jpg",
+   "models/hanging_picture_frame_01/textures/hanging_picture_frame_01_artwork_nor_gl_1k.jpg",
+   "models/hanging_picture_frame_01/textures/hanging_picture_frame_01_arm_1k.jpg",
+   "models/hanging_picture_frame_01/textures/hanging_picture_frame_01_nor_gl_1k.jpg",
+   "models/hanging_picture_frame_01/textures/hanging_picture_frame_01_diff_1k.jpg"
+  ]
+ },
+ "hanging_picture_frame_02": {
+  "kind": "model",
+  "name": "Hanging Picture Frame 02",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/hanging_picture_frame_02",
+  "dimensions": [
+   751.8134415149689,
+   33.07514381594956,
+   499.9999701976776
+  ],
+  "files": [
+   "models/hanging_picture_frame_02/hanging_picture_frame_02.gltf",
+   "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_diff_1k.jpg",
+   "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_artwork_diff_1k.jpg",
+   "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_arm_1k.jpg",
+   "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_artwork_nor_gl_1k.jpg",
+   "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_artwork_roughness_1k.jpg",
+   "models/hanging_picture_frame_02/hanging_picture_frame_02.bin",
+   "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_nor_gl_1k.jpg"
+  ]
+ },
+ "standing_picture_frame_01": {
+  "kind": "model",
+  "name": "Standing Picture Frame 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/standing_picture_frame_01",
+  "dimensions": [
+   200.7998451590538,
+   100.2768762409687,
+   249.65811520814896
+  ],
+  "files": [
+   "models/standing_picture_frame_01/standing_picture_frame_01.gltf",
+   "models/standing_picture_frame_01/textures/standing_picture_frame_01_artwork_rough_1k.jpg",
+   "models/standing_picture_frame_01/textures/standing_picture_frame_01_nor_gl_1k.jpg",
+   "models/standing_picture_frame_01/standing_picture_frame_01.bin",
+   "models/standing_picture_frame_01/textures/standing_picture_frame_01_artwork_diff_1k.jpg",
+   "models/standing_picture_frame_01/textures/standing_picture_frame_01_arm_1k.jpg",
+   "models/standing_picture_frame_01/textures/standing_picture_frame_01_diff_1k.jpg",
+   "models/standing_picture_frame_01/textures/standing_picture_frame_01_artwork_nor_gl_1k.jpg"
+  ]
+ },
+ "modern_ceiling_lamp_01": {
+  "kind": "model",
+  "name": "Modern Ceiling Lamp 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+  "dimensions": [
+   431.6493272781372,
+   431.6607564687729,
+   951.5514969825745
+  ],
+  "files": [
+   "models/modern_ceiling_lamp_01/modern_ceiling_lamp_01.gltf",
+   "models/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_arm_1k.jpg",
+   "models/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_diff_1k.jpg",
+   "models/modern_ceiling_lamp_01/modern_ceiling_lamp_01.bin",
+   "models/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_nor_gl_1k.jpg"
+  ]
+ },
+ "wicker_basket_01": {
+  "kind": "model",
+  "name": "Wicker Basket 01",
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/wicker_basket_01",
+  "dimensions": [
+   383.2242637872696,
+   295.01520097255707,
+   117.42293369024992
+  ],
+  "files": [
+   "models/wicker_basket_01/wicker_basket_01.gltf",
+   "models/wicker_basket_01/textures/wicker_basket_01_arm_1k.jpg",
+   "models/wicker_basket_01/textures/wicker_basket_01_nor_gl_1k.jpg",
+   "models/wicker_basket_01/textures/wicker_basket_01_diff_1k.jpg",
+   "models/wicker_basket_01/wicker_basket_01.bin"
+  ]
+ },
+ "shrub_01": {
+  "kind": "model",
+  "name": "Shrub 01",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/shrub_01",
+  "dimensions": [
+   2586.938261985779,
+   218.97432953119278,
+   395.9742886945605
+  ],
+  "files": [
+   "models/shrub_01/shrub_01.gltf",
+   "models/shrub_01/textures/shrub_01_nor_gl_1k.jpg",
+   "models/shrub_01/shrub_01.bin",
+   "models/shrub_01/textures/shrub_01_arm_1k.jpg",
+   "models/shrub_01/textures/shrub_01_diff_1k.jpg"
+  ]
+ },
+ "shrub_02": {
+  "kind": "model",
+  "name": "Shrub 02",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/shrub_02",
+  "dimensions": [
+   5340.904712677002,
+   2060.703456401825,
+   2070.5229938030243
+  ],
+  "files": [
+   "models/shrub_02/shrub_02.gltf",
+   "models/shrub_02/textures/shrub_02_arm_1k.jpg",
+   "models/shrub_02/textures/shrub_02_nor_gl_1k.jpg",
+   "models/shrub_02/shrub_02.bin",
+   "models/shrub_02/textures/shrub_02_diff_1k.jpg"
+  ]
+ },
+ "shrub_03": {
+  "kind": "model",
+  "name": "Shrub 03",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/shrub_03",
+  "dimensions": [
+   1366.9319450855255,
+   151.20302885770798,
+   402.78380597010255
+  ],
+  "files": [
+   "models/shrub_03/shrub_03.gltf",
+   "models/shrub_03/shrub_03.bin",
+   "models/shrub_03/textures/shrub_03_arm_1k.jpg",
+   "models/shrub_03/textures/shrub_03_diff_1k.jpg",
+   "models/shrub_03/textures/shrub_03_nor_gl_1k.jpg"
+  ]
+ },
+ "shrub_04": {
+  "kind": "model",
+  "name": "Shrub 04",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/shrub_04",
+  "dimensions": [
+   746.7864416539669,
+   186.9201734662056,
+   280.6698549538851
+  ],
+  "files": [
+   "models/shrub_04/shrub_04.gltf",
+   "models/shrub_04/textures/shrub_04_nor_gl_1k.jpg",
+   "models/shrub_04/textures/shrub_04_diff_1k.jpg",
+   "models/shrub_04/textures/shrub_04_arm_1k.jpg",
+   "models/shrub_04/shrub_04.bin"
+  ]
+ },
+ "planter_box_01": {
+  "kind": "model",
+  "name": "Planter Box 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/planter_box_01",
+  "dimensions": [
+   912.6113951206207,
+   413.6679768562317,
+   424.96823612600565
+  ],
+  "files": [
+   "models/planter_box_01/planter_box_01.gltf",
+   "models/planter_box_01/textures/planter_box_01_nor_gl_1k.jpg",
+   "models/planter_box_01/textures/planter_box_01_arm_1k.jpg",
+   "models/planter_box_01/planter_box_01.bin",
+   "models/planter_box_01/textures/planter_box_01_diff_1k.jpg"
+  ]
+ },
+ "planter_pot_clay": {
+  "kind": "model",
+  "name": "Planter Pot Clay",
+  "authors": [
+   "Amal Kumar"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/planter_pot_clay",
+  "dimensions": [
+   265.9967243671417,
+   263.4630501270294,
+   221.87034250237048
+  ],
+  "files": [
+   "models/planter_pot_clay/planter_pot_clay.gltf",
+   "models/planter_pot_clay/textures/planter_pot_clay_diff_1k.jpg",
+   "models/planter_pot_clay/planter_pot_clay.bin",
+   "models/planter_pot_clay/textures/planter_pot_clay_arm_1k.jpg",
+   "models/planter_pot_clay/textures/planter_pot_clay_nor_gl_1k.jpg"
+  ]
+ },
+ "outdoor_table_chair_set_01": {
+  "kind": "model",
+  "name": "Outdoor Table Chair Set 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+  "dimensions": [
+   776.0046124458313,
+   1831.0473561286926,
+   858.5816156119108
+  ],
+  "files": [
+   "models/outdoor_table_chair_set_01/outdoor_table_chair_set_01.gltf",
+   "models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_nor_gl_1k.jpg",
+   "models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_arm_1k.jpg",
+   "models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_arm_1k.jpg",
+   "models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_diff_1k.jpg",
+   "models/outdoor_table_chair_set_01/outdoor_table_chair_set_01.bin",
+   "models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_nor_gl_1k.jpg",
+   "models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_diff_1k.jpg"
+  ]
+ },
+ "grass_medium_01": {
+  "kind": "model",
+  "name": "Grass Medium 01",
+  "authors": [
+   "Rob Tuytel",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/grass_medium_01",
+  "dimensions": [
+   7266.327619552612,
+   1259.2098712921143,
+   1177.0583391189575
+  ],
+  "files": [
+   "models/grass_medium_01/grass_medium_01.gltf",
+   "models/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+   "models/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+   "models/grass_medium_01/textures/grass_medium_01_arm_1k.jpg",
+   "models/grass_medium_01/grass_medium_01.bin"
+  ]
+ },
+ "searsia_lucida": {
+  "kind": "model",
+  "name": "Searsia Lucida",
+  "authors": [
+   "James Ray Cock",
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/searsia_lucida",
+  "dimensions": [
+   4782.970905303955,
+   2844.3095684051514,
+   2339.1980212181807
+  ],
+  "files": [
+   "models/searsia_lucida/searsia_lucida.gltf",
+   "models/searsia_lucida/searsia_lucida.bin",
+   "models/searsia_lucida/textures/searsia_lucida_nor_gl_1k.jpg",
+   "models/searsia_lucida/textures/searsia_lucida_diff_1k.jpg",
+   "models/searsia_lucida/textures/searsia_lucida_arm_1k.jpg"
+  ]
+ },
+ "fern_02": {
+  "kind": "model",
+  "name": "Fern 02",
+  "authors": [
+   "Rob Tuytel",
+   "Rico Cilliers"
+  ],
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/fern_02",
+  "dimensions": [
+   1972.5302457809448,
+   1724.0281701087952,
+   427.6947118341923
+  ],
+  "files": [
+   "models/fern_02/fern_02.gltf",
+   "models/fern_02/textures/fern_02_arm_1k.jpg",
+   "models/fern_02/textures/fern_02_diff_1k.jpg",
+   "models/fern_02/textures/fern_02_nor_gl_1k.jpg",
+   "models/fern_02/fern_02.bin"
+  ]
+ },
+ "GlamVelvetSofa": {
+  "kind": "model",
+  "name": "Glam Velvet Sofa",
+  "authors": [
+   "Wayfair, LLC",
+   "Eric Chadwick"
+  ],
+  "license": "CC BY 4.0",
+  "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlamVelvetSofa",
+  "files": [
+   "models/GlamVelvetSofa/GlamVelvetSofa.glb"
+  ]
+ }
+}

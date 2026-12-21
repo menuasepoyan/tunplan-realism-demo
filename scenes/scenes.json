@@ -1,0 +1,221 @@
+[
+ {
+  "id": "ararat-house",
+  "file": "ararat-house.glb",
+  "kind": "exterior",
+  "title": "Ararat · House",
+  "size": [
+   12,
+   9
+  ],
+  "bounds": {
+   "min": [
+    -0.3199999928474426,
+    -0.31200000643730164,
+    -0.3199999928474426
+   ],
+   "max": [
+    12.319999694824219,
+    5.523796558380127,
+    9.319999694824219
+   ]
+  },
+  "sun": {
+   "azimuth": 155,
+   "elevation": 39
+  },
+  "rooms": [
+   {
+    "name": "kitchen",
+    "type": "kitchen",
+    "x": 2,
+    "y": 2
+   },
+   {
+    "name": "bath",
+    "type": "bath",
+    "x": 5,
+    "y": 1
+   },
+   {
+    "name": "hall",
+    "type": "hall",
+    "x": 5,
+    "y": 3
+   },
+   {
+    "name": "living",
+    "type": "living",
+    "x": 3,
+    "y": 6
+   },
+   {
+    "name": "bed",
+    "type": "bed",
+    "x": 10,
+    "y": 1
+   },
+   {
+    "name": "bed",
+    "type": "bed",
+    "x": 10,
+    "y": 5
+   }
+  ]
+ },
+ {
+  "id": "ararat-interior-shell",
+  "file": "ararat-interior-shell.glb",
+  "kind": "interior",
+  "title": "Ararat · Interior shell",
+  "size": [
+   12,
+   9
+  ],
+  "bounds": {
+   "min": [
+    -0.1770000010728836,
+    -0.31200000643730164,
+    -0.1770000010728836
+   ],
+   "max": [
+    12.177000045776367,
+    2.700000047683716,
+    9.177000045776367
+   ]
+  },
+  "sun": {
+   "azimuth": 155,
+   "elevation": 39
+  },
+  "rooms": [
+   {
+    "name": "kitchen",
+    "type": "kitchen",
+    "x": 2,
+    "y": 2
+   },
+   {
+    "name": "bath",
+    "type": "bath",
+    "x": 5,
+    "y": 1
+   },
+   {
+    "name": "hall",
+    "type": "hall",
+    "x": 5,
+    "y": 3
+   },
+   {
+    "name": "living",
+    "type": "living",
+    "x": 3,
+    "y": 6
+   },
+   {
+    "name": "bed",
+    "type": "bed",
+    "x": 10,
+    "y": 1
+   },
+   {
+    "name": "bed",
+    "type": "bed",
+    "x": 10,
+    "y": 5
+   }
+  ]
+ },
+ {
+  "id": "ararat-exterior",
+  "file": "ararat-exterior.glb",
+  "kind": "exterior",
+  "title": "Ararat · Exterior",
+  "size": [
+   12,
+   9
+  ],
+  "bounds": {
+   "min": [
+    -0.3199999928474426,
+    -0.31200000643730164,
+    -0.3199999928474426
+   ],
+   "max": [
+    12.319999694824219,
+    5.523796558380127,
+    9.319999694824219
+   ]
+  },
+  "sun": {
+   "azimuth": 155,
+   "elevation": 39
+  },
+  "rooms": []
+ },
+ {
+  "id": "ararat-interior",
+  "file": "ararat-interior.glb",
+  "kind": "interior",
+  "title": "Ararat · Interior",
+  "size": [
+   12,
+   9
+  ],
+  "bounds": {
+   "min": [
+    -0.1770000010728836,
+    -0.31200000643730164,
+    -0.1770000010728836
+   ],
+   "max": [
+    12.177000045776367,
+    2.700000047683716,
+    9.177000045776367
+   ]
+  },
+  "sun": {
+   "azimuth": 155,
+   "elevation": 39
+  },
+  "rooms": [
+   {
+    "name": "kitchen",
+    "type": "kitchen",
+    "x": 2,
+    "y": 2
+   },
+   {
+    "name": "bath",
+    "type": "bath",
+    "x": 5,
+    "y": 1
+   },
+   {
+    "name": "hall",
+    "type": "hall",
+    "x": 5,
+    "y": 3
+   },
+   {
+    "name": "living",
+    "type": "living",
+    "x": 3,
+    "y": 6
+   },
+   {
+    "name": "bed",
+    "type": "bed",
+    "x": 10,
+    "y": 1
+   },
+   {
+    "name": "bed",
+    "type": "bed",
+    "x": 10,
+    "y": 5
+   }
+  ]
+ }
+]

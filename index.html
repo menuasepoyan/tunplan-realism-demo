@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TunPlan · Realism prototype</title>
+<meta name="claude:search" content="Interactive 3D example house rendered in the browser. Orbit around a furnished living room, garden and entrance; when the camera rests the view refines into a path-traced, denoised photo. Has saved camera views and sliders for sun direction, exposure and render quality. An architectural visualisation / real-time ray tracing demo.">
+<style>:root{color-scheme:light;font:14px/1.35 system-ui,-apple-system,Segoe UI,sans-serif}html,body{background:#15161a;height:100%;margin:0;overflow:hidden}canvas#view{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}.bar{backdrop-filter:blur(8px);background:#faf9f6f0;border-radius:14px;align-items:center;gap:6px;padding:6px;display:flex;position:fixed;box-shadow:0 2px 14px #00000040}#top{top:12px;left:50%;transform:translate(-50%)}#side{flex-direction:column;align-items:stretch;gap:10px;width:214px;padding:12px;top:12px;left:12px}#status{font-variant-numeric:tabular-nums;color:#33342f;padding:8px 14px;bottom:12px;left:50%;transform:translate(-50%)}button{font:inherit;color:#23241f;cursor:pointer;background:#eceae3;border:0;border-radius:9px;padding:7px 12px}button:hover{background:#e2dfd5}button.on{background:#ffcd3c;font-weight:600}button:disabled{opacity:.45;cursor:default}label{color:#55564f;gap:3px;font-size:12px;display:grid}input[type=range]{width:100%;margin:0}.row{flex-wrap:wrap;gap:5px;display:flex}.row button{padding:5px 9px;font-size:12.5px}h1{letter-spacing:.02em;color:#23241f;margin:0;font-size:13px}small{color:#77786f}small a{color:inherit}#credits{font-size:11px;line-height:1.35}@media (width<=900px){#top{left:auto;right:12px;transform:none}}#fatal{color:#fff;text-align:center;place-items:center;padding:24px;display:none;position:fixed;inset:0}</style>
+  <script type="module" crossorigin src="./assets/index-DZfdFZrq.js"></script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div class="bar" id="top">
+  <button data-scene="ararat-house">House</button>
+      <button data-scene="ararat-interior">Interior</button>
+  <button data-scene="ararat-exterior">Exterior</button>
+  <span style="width:1px;height:22px;background:#cfccc2"></span>
+  <button id="live" class="on" title="Real-time physically based view">Live</button>
+  <button id="photo" title="Path-traced photo: true bounced light">Photo</button>
+  <button id="save" title="Save the current image as PNG">Save PNG</button>
+</div>
+<div class="bar" id="side">
+  <h1>TunPlan · Realism prototype</h1>
+  <div class="row" id="views"></div>
+  <label>Sun direction <input id="sun" type="range" min="0" max="360" step="1"></label>
+  <label>Exposure <input id="exposure" type="range" min="-3" max="4" step="0.05"></label>
+  <label>Photo resolution <input id="quality" type="range" min="0.4" max="1" step="0.05" value="0.75"></label>
+  <label>Photo samples <input id="samples" type="range" min="16" max="512" step="16" value="96"></label>
+  <small id="gpu"></small>
+  <small id="credits">Sofa: “Glam Velvet Sofa” © 2021 Wayfair, LLC, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, from the Khronos glTF Sample Assets. Sky, surfaces and other models: <a href="https://polyhaven.com">Poly Haven</a>, CC0.</small>
+</div>
+<div class="bar" id="status">Loading…</div>
+<div id="fatal"></div>
+</body>
+</html>
